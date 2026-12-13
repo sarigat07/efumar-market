@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ef'umar eFootball Market | Buy and Sell eFootball Accounts in India</title>
+<meta name="description" content="Browse eFootball Konami ID accounts or sell yours. Prices in INR. No passwords collected. ef'umar eFootball Market, India.">
+<meta name="theme-color" content="#0e1012">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%232ee67d'/%3E%3Ctext x='32' y='46' font-size='36' font-weight='900' text-anchor='middle' fill='%2304140a' font-family='Arial'%3Eef%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="site-header" id="top">
+  <a href="#top" class="logo">
+    <span class="logo-mark">ef</span>
+    <span class="logo-text">ef'umar <b>eFootball Market</b></span>
+  </a>
+  <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+  <nav class="nav" id="nav">
+    <a href="#top">Home</a>
+    <a href="#marketplace">Marketplace</a>
+    <a href="#featured">Featured</a>
+    <a href="#showcase">Players</a>
+    <a href="#recent">Recent</a>
+    <a href="#sold">Sold</a>
+    <a href="#sell">Sell</a>
+    <a href="#how">How It Works</a>
+    <a href="#contact">Contact</a>
+    <a href="https://wa.me/917600348392" class="btn btn-primary nav-cta" target="_blank" rel="noopener">WhatsApp Us</a>
+  </nav>
+</header>
+<main>
+
+  <!-- HERO -->
+    <section class="hero">
+    <h1>Buy and sell<br>eFootball accounts</h1>
+    <p class="hero-sub">Konami ID accounts only. Every listing comes with a team screenshot and a video. You pay ef'umar, never the seller.</p>
+    <div class="hero-actions">
+      <a href="#featured" class="btn btn-primary">Browse accounts</a>
+      <a href="#sell" class="btn btn-outline">Sell your account</a>
+    </div>
+    <ul class="trust">
+      <li>Konami ID accounts only</li>
+      <li>We never ask for passwords</li>
+      <li>Prices in rupees</li>
+    </ul>
+          <div class="hero-ticket" id="heroTicket"></div>
+    </section>
+
+  
+  <!-- NOTICE -->
+  
+    <section class="notice">
+    <strong>Demo listings.</strong> The accounts below are examples until real listings are approved. We accept Konami ID accounts only and never ask for passwords, OTPs or recovery codes.
+    </section>
+
+    <!-- FEATURED -->
+  <section class="section" id="featured">
+    <div class="section-head">
+      <h2>Featured <span class="grad">Accounts</span></h2>
+      <a href="#marketplace" class="link-all">View all →</a>
+    </div>
+    <div class="grid" id="featuredGrid"></div>
+  </section>
+  
+      <!-- MARKETPLACE -->
+  <section class="section" id="marketplace">
+    <div class="section-head">
+      <h2>Account <span class="grad">Marketplace</span></h2>
+      <span class="count" id="marketCount"></span>
+    </div>
+
+        <div class="quick-filters" id="quickFilters"></div>
+
+    <div class="filters">
+      <input type="search" id="searchInput" placeholder="Search by ID, name, division or tag" autocomplete="off" aria-label="Search accounts">
+      <div class="filter-row">
+        <input type="number" id="minPrice" placeholder="Min ₹" inputmode="numeric" min="0" aria-label="Minimum price">
+        <input type="number" id="maxPrice" placeholder="Max ₹" inputmode="numeric" min="0" aria-label="Maximum price">
+      </div>
+      <div class="filter-row">
+        <select id="divisionFilter" aria-label="Filter by division">
+          <option value="all">All divisions</option>
+        </select>
+        <select id="sortSelect" aria-label="Sort accounts">
+          <option value="newest">Newest first</option>
+          <option value="priceLow">Price: Low to High</option>
+          <option value="priceHigh">Price: High to Low</option>
+          <option value="level">Highest level</option>
+          <option value="players">Most players</option>
+        </select>
+      </div>
+      <button type="button" class="btn btn-outline reset-btn" id="resetBtn">Reset filters</button>
+    </div>
+
+    <div class="grid" id="marketGrid"></div>
+  </section>
+
+  <!-- RECENT -->
+  <section class="section" id="recent">
+    <div class="section-head">
+      <h2>Recently <span class="grad">Added</span></h2>
+    </div>
+    <div class="grid" id="recentGrid"></div>
+  </section>
+
+  <!-- SOLD -->
+  <section class="section" id="sold">
+    <div class="section-head">
+      <h2>Sold <span class="grad">Accounts</span></h2>
+    </div>
+    <div class="grid" id="soldGrid"></div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="section" id="how">
+    <div class="section-head">
+      <h2>How It <span class="grad">Works</span></h2>
+    </div>
+    <div class="steps">
+      <div class="step"><span class="step-n">1</span><h3>Browse</h3><p>Find an account that fits your budget and squad.</p></div>
+      <div class="step"><span class="step-n">2</span><h3>Contact</h3><p>Message us on WhatsApp with the listing ID.</p></div>
+      <div class="step"><span class="step-n">3</span><h3>Pay &amp; receive</h3><p>Confirm details with ef'umar on WhatsApp, pay ef'umar, then get your account.</p></div>
+    </div>
+  </section>
+
+    <!-- SELL CTA -->
+  <section class="sell" id="sell">
+    <h2>Have an account to sell?</h2>
+    <p>List your Konami ID account. Never share passwords, OTPs or recovery codes with anyone.</p>
+    <a href="#sell-form" class="btn btn-primary">Submit Your Account</a>
+  </section>
+
+    <!-- SELL FORM -->
+
+  <section class="section" id="sell-form">
+    <div class="section-head">
+      <h2>Sell Your <span class="grad">Account</span></h2>
+    </div>
+
+    <div class="panel safety">
+      <h2>Before you start</h2>
+      <ul class="check-list">
+        <li>Only Konami ID accounts are accepted.</li>
+        <li>A main team screenshot and a short video of your account are required.</li>
+        <li>After approval, your video and photos may be shown to buyers. Do not show any password, email, phone number or code in them.</li>
+        <li>Never enter a password, OTP, recovery code or login email in this form.</li>
+        <li>Details are checked by the admin before anything is listed.</li>
+      </ul>
+    </div>
+
+    <form id="sellForm" class="sell-form" novalidate>
+            <h3 class="form-group">About you</h3>
+      <div class="field">
+        <label for="fLogin">Account login method *</label>
+        <select id="fLogin" name="login">
+          <option value="">Choose one</option>
+          <option value="konami">Konami ID</option>
+          <option value="google">Google account</option>
+          <option value="gplay">Google Play account</option>
+          <option value="apple">Apple Game Center</option>
+        </select>
+        <small class="err"></small>
+      </div>
+      <div class="form-alert" id="loginWarn" hidden>
+        Sorry, we only accept <b>Konami ID</b> accounts. Google, Google Play and Apple Game Center accounts cannot be listed.
+      </div>
+
+      <div class="field">
+        <label for="fName">Your name *</label>
+        <input type="text" id="fName" name="name" maxlength="50" autocomplete="name" placeholder="e.g. Rahul">
+        <small class="err"></small>
+      </div>
+
+      <div class="field">
+        <label for="fPhone">Your WhatsApp number *</label>
+        <input type="tel" id="fPhone" name="phone" inputmode="numeric" maxlength="16" autocomplete="tel" placeholder="10-digit Indian mobile number">
+        <small class="err"></small>
+      </div>
+
+            <div class="field">
+        <label for="fUsername">Your eFootball username *</label>
+        <input type="text" id="fUsername" name="username" maxlength="30" autocomplete="off" placeholder="Your in-game name">
+        <small class="hint">Your in-game name only. Never your login email or password.</small>
+        <small class="err"></small>
+            </div>
+
+            <h3 class="form-group">Your account</h3>
+      
+      <div class="field-row">
+        <div class="field">
+          <label for="fDivision">Division *</label>
+          <select id="fDivision" name="division">
+            <option value="">Choose</option>
+            <option>Division 1</option>
+            <option>Division 2</option>
+            <option>Division 3</option>
+            <option>Division 4</option>
+            <option>Division 5 or lower</option>
+          </select>
+          <small class="err"></small>
+        </div>
+        <div class="field">
+          <label for="fStrength">Total team strength *</label>
+          <input type="number" id="fStrength" name="strength" inputmode="numeric" min="1" max="20000" placeholder="e.g. 3200">
+          <small class="err"></small>
+        </div>
+      </div>
+
+      <div class="field-row">
+        <div class="field">
+          <label for="fPlayers">Total players *</label>
+          <input type="number" id="fPlayers" name="players" inputmode="numeric" min="1" max="1000" placeholder="e.g. 30">
+          <small class="err"></small>
+        </div>
+        <div class="field">
+          <label for="fPrice">Asking price (₹) *</label>
+          <input type="number" id="fPrice" name="price" inputmode="numeric" min="100" max="1000000" placeholder="e.g. 3500">
+          <small class="err"></small>
+        </div>
+      </div>
+
+      <div class="field-row">
+        <div class="field">
+          <label for="fCoins">Coins *</label>
+          <input type="text" id="fCoins" name="coins" maxlength="12" placeholder="e.g. 800K">
+          <small class="err"></small>
+        </div>
+        <div class="field">
+          <label for="fGp">GP *</label>
+          <input type="text" id="fGp" name="gp" maxlength="12" placeholder="e.g. 60K">
+          <small class="err"></small>
+        </div>
+      </div>
+
+      <h3 class="form-group">Cards in your squad</h3>
+      
+      <div class="field-row">
+        <div class="field">
+          <label for="fEpic">Epic cards *</label>
+          <input type="number" id="fEpic" name="epic" inputmode="numeric" min="0" max="1000" placeholder="0">
+          <small class="err"></small>
+        </div>
+        <div class="field">
+          <label for="fLegendary">Legendary cards *</label>
+          <input type="number" id="fLegendary" name="legendary" inputmode="numeric" min="0" max="1000" placeholder="0">
+          <small class="err"></small>
+        </div>
+      </div>
+
+      <div class="field-row">
+        <div class="field">
+          <label for="fBigTime">Big Time cards *</label>
+          <input type="number" id="fBigTime" name="bigtime" inputmode="numeric" min="0" max="1000" placeholder="0">
+          <small class="err"></small>
+        </div>
+        <div class="field">
+          <label for="fShowTime">Show Time cards *</label>
+          <input type="number" id="fShowTime" name="showtime" inputmode="numeric" min="0" max="1000" placeholder="0">
+          <small class="err"></small>
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="fPaid">Number of paid cards *</label>
+        <input type="number" id="fPaid" name="paid" inputmode="numeric" min="0" max="1000" placeholder="0">
+        <small class="err"></small>
+      </div>
+
+            <h3 class="form-group">Description and proof</h3>
+
+      <div class="field">
+        <label for="fDesc">Description *</label>
+        <textarea id="fDesc" name="desc" rows="5" maxlength="600" placeholder="Best players, squad strength, anything buyers should know"></textarea>
+        <div class="field-foot"><small class="err"></small><small class="counter" id="descCount">0 / 600</small></div>
+      </div>
+
+      <div class="field">
+        <label for="fMain">Main team screenshot * (required)</label>
+        <input type="file" id="fMain" name="main" accept="image/*">
+        <small class="hint">Your full squad screen showing team strength. This is the cover photo of your listing. JPG, PNG or WebP.</small>
+        <small class="err"></small>
+        <div class="shots" id="mainPreview"></div>
+      </div>
+
+      <div class="field">
+        <label for="fVideo">Account video * (required)</label>
+        <input type="file" id="fVideo" accept="video/*">
+        <small class="hint">Record your squad, team strength and cards. MP4, MOV or WebM, up to 50 MB (about 1 minute).</small>
+        <small class="err"></small>
+        <video id="videoPreview" class="vid-preview" controls playsinline preload="metadata" hidden></video>
+      </div>
+
+      <div class="field">
+        <label for="fShots">More screenshots (optional, up to 5)</label>
+        <input type="file" id="fShots" accept="image/*" multiple>
+        <small class="hint">JPG, PNG or WebP, up to 5 MB each.</small>
+        <small class="err"></small>
+        <div class="shots" id="shotPreview"></div>
+      </div>
+
+      <div class="checks">
+        <label class="check"><input type="checkbox" id="cOwn"> <span>I am the real owner of this account.</span></label>
+        <label class="check"><input type="checkbox" id="cSafe"> <span>I will never type or post my password, OTP or recovery code on this website.</span></label>
+        <label class="check"><input type="checkbox" id="cMedia"> <span>I agree that my video and photos may be shown to buyers on my listing. They show no password, email, phone number or code.</span></label>
+        <label class="check"><input type="checkbox" id="cTerms"> <span>I accept the <a href="#terms" class="inline-link">Terms and Conditions</a> and <a href="#privacy" class="inline-link">Privacy Policy</a>.</span></label>
+        <small class="err" id="checksErr"></small>
+      </div>
+
+      <div class="hp" aria-hidden="true">
+        <label for="fWebsite">Leave this field empty</label>
+        <input type="text" id="fWebsite" name="website" tabindex="-1" autocomplete="off">
+      </div>
+
+      <button type="submit" class="btn btn-primary submit-btn" id="submitBtn">Review &amp; Submit</button>
+    </form>
+
+        <div class="panel result" id="sellResult" hidden>
+      <h2>Submitted for review</h2>
+      <p id="resultRef"></p>
+      <ol class="next-steps">
+        <li><b>We check it</b>We look at your video, photos and details.</li>
+        <li><b>We message you</b>If anything is missing, we contact you on the WhatsApp number you gave.</li>
+        <li><b>You go live</b>If approved, your account appears on the marketplace and we tell you.</li>
+      </ol>
+      
+      <button type="button" class="btn btn-outline" id="resultReset">Submit another account</button>
+        </div>
+  </section>
+
+    <!-- CONTACT -->
+  <section class="section" id="contact">
+    <div class="section-head">
+      <h2>Contact <span class="grad">Us</span></h2>
+    </div>
+
+    <div class="quick-grid">
+      <a href="#" class="quick" data-wa="buy" target="_blank" rel="noopener"><span class="q-ico">🛒</span><b>Buy an account</b><small>Ask about a listing</small></a>
+      <a href="#" class="quick" data-wa="sell" target="_blank" rel="noopener"><span class="q-ico">💰</span><b>Sell an account</b><small>Konami ID only</small></a>
+      <a href="#" class="quick" data-wa="question" target="_blank" rel="noopener"><span class="q-ico">❓</span><b>Ask a question</b><small>We usually reply in 24h</small></a>
+      <a href="#" class="quick" data-wa="report" target="_blank" rel="noopener"><span class="q-ico">🚩</span><b>Report a problem</b><small>Scams or issues</small></a>
+    </div>
+
+    <form id="contactForm" class="sell-form contact-form" novalidate>
+      <h3>Send a message</h3>
+      <div class="field">
+        <label for="cName">Your name *</label>
+        <input type="text" id="cName" name="cname" maxlength="50" autocomplete="name" placeholder="e.g. Rahul">
+        <small class="err"></small>
+      </div>
+      <div class="field">
+        <label for="cTopic">Topic *</label>
+        <select id="cTopic" name="ctopic">
+          <option value="">Choose one</option>
+          <option>Buying an account</option>
+          <option>Selling an account</option>
+          <option>General question</option>
+          <option>Report a problem</option>
+        </select>
+        <small class="err"></small>
+      </div>
+      <div class="field">
+        <label for="cMsg">Message *</label>
+        <textarea id="cMsg" name="cmsg" rows="4" maxlength="400" placeholder="How can we help?"></textarea>
+        <small class="err"></small>
+      </div>
+      <small class="hint">Never write a password, OTP or recovery code here.</small>
+      <button type="submit" class="btn btn-primary submit-btn btn-chat">Send on WhatsApp</button></form>
+      
+
+    <div class="info-list">
+      <a href="https://wa.me/917600348392" target="_blank" rel="noopener"><span>💬</span><div><b>WhatsApp</b><small>+91 7600348392</small></div></a>
+      <a href="mailto:umarsarigat6@gmail.com"><span>✉️</span><div><b>Email</b><small>umarsarigat6@gmail.com</small></div></a>
+      <div class="info-item"><span>📷</span><div><b>Instagram</b><small>Coming Soon</small></div></div>
+      <div class="info-item"><span>📍</span><div><b>Country</b><small>India · Prices in INR (₹)</small></div></div>
+    </div>
+  </section>
+</main>
+  
+<!-- ACCOUNT DETAIL VIEW (filled by JavaScript) -->
+<section class="detail" id="detailView" hidden></section>
+<!-- LEGAL PAGES (filled by JavaScript) -->
+<section class="legal" id="legalView" hidden></section>
+
+<!-- ADMIN VIEW (filled by JavaScript) -->
+<section class="admin" id="adminView" hidden></section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-brand">
+    <span class="logo-mark">ef</span>
+    <div>
+      <strong>ef'umar eFootball Market</strong>
+      <small>Run by ef'umar in India</small>
+    </div>
+  </div>
+  <div class="footer-links">
+    <a href="https://wa.me/917600348392" target="_blank" rel="noopener">WhatsApp: +91 7600348392</a>
+    <a href="mailto:umarsarigat6@gmail.com">Email: umarsarigat6@gmail.com</a>
+    <span>Instagram: coming soon</span>
+  </div>
+  <div class="footer-legal">
+    <a href="#terms">Terms</a>
+    <a href="#privacy">Privacy</a>
+    <a href="#refund">Refunds</a>
+    <a href="#disclaimer">Disclaimer</a>
+  </div>
+  <p class="staff-link"><a href="#admin">Staff login</a></p>
+  <p class="copy">© <span id="year"></span> ef'umar eFootball Market. Not affiliated with Konami.</p>
+</footer>
+
+<!-- FLOATING WHATSAPP -->
+<a class="wa-float" href="https://wa.me/917600348392?text=Hi%20ef'umar%2C%20I%20am%20interested%20in%20an%20eFootball%20account." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">💬</a>
+
+<!-- SUBMIT SUCCESS POPUP -->
+<div class="modal" id="submitModal" hidden>
+  <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-ico">✅</div>
+    <h2 id="modalTitle">Account submitted!</h2>
+    <p>Thank you! Your account has been sent for admin review. Nothing is listed until it is approved.</p>
+    <div class="modal-ref">Reference: <b id="modalRef"></b></div>
+    <p class="modal-small">Save this reference. We may contact you on the WhatsApp number you entered.</p>
+    <button type="button" class="btn btn-primary" id="modalOk">OK</button>
+  </div>
+</div>
+
+
+    <button type="button" class="to-top" id="toTop" aria-label="Back to top"></button>
+
+<!-- TOAST -->
+<div class="toast" id="toast"></div>
+
+<script src="script.js"></script>
+
+      </body>
+</html>
